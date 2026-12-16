@@ -67,18 +67,6 @@
     "node": ">=18",
     "vscode": "^1.40.0"
   },
-  "devEngines": {
-    "runtime": {
-      "name": "node",
-      "version": "26",
-      "onFail": "warn"
-    },
-    "packageManager": {
-      "name": "npm",
-      "version": "12.2.1",
-      "onFail": "warn"
-    }
-  },
   "icon": "logo.png",
   "sponsor": {
     "url": "https://github.com/ModyQyW/sponsors"
